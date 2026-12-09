@@ -1,0 +1,54 @@
+{
+  "description": "Four visible development cases; no independent held-out evaluation.",
+  "n": 4,
+  "decision_accuracy": 0.75,
+  "route_accuracy": 0.75,
+  "human_review_rate": 0.75,
+  "valid_citation_rate": 1.0,
+  "required_clause_case_rate": 0.75,
+  "mean_latency_ms": 0.663,
+  "p95_latency_ms": 0.931,
+  "p95_method": "nearest rank; with four samples this is the maximum",
+  "rows": [
+    {
+      "claim_id": "CLM-SYN-001",
+      "expected_decision": "covered",
+      "decision": "undetermined",
+      "expected_route": "automatic",
+      "route": "human_review",
+      "fraud_score": 0.0,
+      "required_clauses_present": false,
+      "latency_ms": 0.931
+    },
+    {
+      "claim_id": "CLM-SYN-002",
+      "expected_decision": "undetermined",
+      "decision": "undetermined",
+      "expected_route": "human_review",
+      "route": "human_review",
+      "fraud_score": 0.0,
+      "required_clauses_present": true,
+      "latency_ms": 0.546
+    },
+    {
+      "claim_id": "CLM-SYN-003",
+      "expected_decision": "undetermined",
+      "decision": "undetermined",
+      "expected_route": "fraud_review",
+      "route": "fraud_review",
+      "fraud_score": 1.0,
+      "required_clauses_present": true,
+      "latency_ms": 0.63
+    },
+    {
+      "claim_id": "CLM-SYN-004",
+      "expected_decision": "not_covered",
+      "decision": "not_covered",
+      "expected_route": "automatic",
+      "route": "automatic",
+      "fraud_score": 0.0,
+      "required_clauses_present": true,
+      "latency_ms": 0.543
+    }
+  ]
+}
